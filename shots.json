@@ -1,0 +1,6 @@
+[
+  { "name": "1-cover.jpg", "query": "?shot=cover" },
+  { "name": "2-infiltration.jpg", "query": "?shot=play" },
+  { "name": "3-vault-escape.jpg", "query": "?shot=vault" },
+  { "name": "4-ghost.jpg", "query": "?shot=ghost" }
+]
